@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-P9NXCBJM');</script>
+  <!-- End Google Tag Manager -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <title>Yuhan (Cathy) Xue</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #1a1a18;
+      --paper: #f5f2eb;
+      --cream: #ede8dc;
+      --accent: #7a4a2c;
+      --accent-light: #c4925a;
+      --muted: #6b6558;
+      --rule: #cfc9ba;
+      --serif: 'Playfair Display', Georgia, serif;
+      --body: 'Source Serif 4', Georgia, serif;
+    }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 17px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* ── Grain overlay ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: .018;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 200px;
+    }
+
+    /* ── Layout ── */
+    .site-wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* ── Header / Nav ── */
+    header {
+      border-bottom: 1px solid var(--rule);
+      padding: 1.4rem 0;
+      position: sticky;
+      top: 0;
+      background: var(--paper);
+      z-index: 100;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .nav-name {
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: .02em;
+      color: var(--accent);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-family: var(--body);
+      font-size: .88rem;
+      font-weight: 300;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      position: relative;
+      transition: color .2s;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0; right: 0;
+      height: 1px;
+      background: var(--accent-light);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .25s ease;
+    }
+
+    .nav-links a:hover { color: var(--ink); }
+    .nav-links a:hover::after { transform: scaleX(1); }
+
+    /* ── Hero ── */
+    .hero {
+      padding: 3.5rem 0 3.5rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 3rem;
+      align-items: start;
+      animation: fadeUp .7s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    .hero-text h1 {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.15;
+      color: var(--accent);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-text h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      font-weight: 300;
+      color: var(--muted);
+      letter-spacing: .04em;
+      margin-bottom: 1.6rem;
+    }
+
+    .hero-bio {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: var(--ink);
+      max-width: 620px;
+    }
+
+    .hero-bio a { color: var(--accent); text-underline-offset: 3px; }
+
+    .hero-contact {
+      margin-top: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      gap: .35rem;
+      font-size: .9rem;
+      color: var(--muted);
+    }
+
+    .hero-contact a { color: var(--accent); text-decoration: none; }
+    .hero-contact a:hover { text-decoration: underline; }
+
+    .hero-photo-wrap {
+      flex-shrink: 0;
+      width: 240px;
+    }
+
+    .hero-photo-wrap .hero-contact {
+      margin-top: 1rem;
+      font-size: .85rem;
+      line-height: 1.6;
+      gap: .5rem;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: .5rem;
+      text-align: left;
+    }
+
+    .contact-row .ci {
+      width: 1.4em;
+      flex-shrink: 0;
+    }
+
+    .contact-label { color: var(--ink); }
+
+    /* ── Divider rule ── */
+    .rule-section {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 2.5rem 0;
+    }
+
+    /* ── Section titles ── */
+    .section-title {
+      font-family: var(--serif);
+      font-size: 1.5rem;
+      font-weight: 400;
+      font-style: italic;
+      color: var(--accent);
+      margin-bottom: 1.6rem;
+      padding-top: .5rem;
+    }
+
+    /* ── Research ── */
+    .paper-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      animation: fadeUp .7s .1s ease both;
+    }
+
+    .paper-item {
+      padding: 1.1rem 1.3rem;
+      border-left: 3px solid var(--cream);
+      background: white;
+      border-radius: 0 4px 4px 0;
+      box-shadow: 0 1px 4px rgba(0,0,0,.04);
+      transition: border-color .2s, box-shadow .2s;
+    }
+
+    .paper-item:hover {
+      border-left-color: var(--accent-light);
+      box-shadow: 0 3px 12px rgba(0,0,0,.08);
+    }
+
+    .paper-title {
+      font-family: var(--body);
+      font-size: .97rem;
+      font-weight: 400;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+
+    .paper-meta {
+      font-size: .83rem;
+      color: var(--muted);
+      margin-top: .25rem;
+    }
+
+    .paper-link {
+      display: inline-block;
+      margin-top: .35rem;
+      font-size: .8rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 400;
+    }
+
+    .paper-link:hover { text-decoration: underline; }
+
+    .subsection-label {
+      font-size: .78rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 400;
+      margin: 2rem 0 .8rem;
+      padding-bottom: .4rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    /* ── Teaching ── */
+    .teaching-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      animation: fadeUp .7s .15s ease both;
+    }
+
+    .course-group {
+      background: white;
+      border-radius: 6px;
+      padding: 1.2rem 1.4rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,.04);
+    }
+
+    .course-group h3 {
+      font-size: .78rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-family: var(--body);
+      font-weight: 400;
+      margin-bottom: .8rem;
+      padding-bottom: .5rem;
+      border-bottom: 1px solid var(--cream);
+    }
+
+    .course-group ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .35rem;
+    }
+
+    .course-group li {
+      font-size: .88rem;
+      color: var(--ink);
+    }
+
+    .course-group li span {
+      color: var(--muted);
+      font-size: .8rem;
+      display: block;
+    }
+
+    .teaching-award {
+      margin-top: 1.5rem;
+      font-size: .88rem;
+      color: var(--muted);
+    }
+
+    .advising-block {
+      margin-top: 1.5rem;
+    }
+
+    .advising-block p { font-size: .9rem; color: var(--muted); line-height: 1.7; }
+    .advising-block strong { color: var(--ink); font-weight: 400; }
+
+    /* ── Footer ── */
+    footer {
+      margin-top: 5rem;
+      padding: 2rem 0;
+      border-top: 1px solid var(--rule);
+      font-size: .82rem;
+      color: var(--muted);
+      text-align: center;
+      letter-spacing: .04em;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-photo-wrap { width:auto; display:flex; flex-direction:column; align-items:flex-start; margin-bottom:1rem; }
+      .teaching-grid { grid-template-columns: 1fr; }
+      .nav-links { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9NXCBJM"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header>
+  <div class="site-wrap">
+    <nav>
+      <a href="#home" class="nav-name">Yuhan (Cathy) Xue</a>
+      <ul class="nav-links">
+        <li><a href="#research">Research</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ── HOME ── -->
+<main>
+  <div class="site-wrap">
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Yuhan <em>(Cathy)</em> Xue</h1>
+        <p class="hero-bio" style="margin-top:1.5rem;">
+          I am a Professor in the
+          <a href="https://www.uww.edu/cobe/departments/economics" target="_blank">Department of Economics</a>
+          at the <a href="http://www.uww.edu/cobe/" target="_blank">College of Business and Economics</a>,
+          <a href="http://www.uww.edu/" target="_blank">University of Wisconsin–Whitewater</a>.
+        </p>
+        <p class="hero-bio" style="margin-top:1.5rem;">
+          My research spans labor economics, health economics, public economics, and applied microeconomics. I am keenly interested in empirically examining how public policies shape individual choices and long-term socioeconomic outcomes, drawing on natural experiments and rich administrative data. Some of my prior work investigates how policy designs affect criminal behavior and how potential offenders respond to incentives. I have also conducted a range of studies on how social programs and policies influence the lives of women, children, and youth, affecting their health behavior, educational attainment, reproductive choices, and intergenerational outcomes.
+        </p>
+      </div>
+      <div class="hero-photo-wrap" style="margin-top:0.1rem;">
+        <img src="photo.jpg" alt="Yuhan (Cathy) Xue"
+          style="width:240px; height:auto; max-width:100%; display:block; border-radius:4px;
+                 box-shadow:0 4px 20px rgba(0,0,0,0.12);" />
+        <div class="hero-contact">
+          <div class="contact-row"><span class="ci">📧</span><a href="mailto:xuey@uww.edu">Email</a></div>
+          <div class="contact-row"><span class="ci">💼</span><a href="https://www.linkedin.com/in/xueyuhan/" target="_blank" rel="noopener">LinkedIn</a></div>
+          <div class="contact-row"><span class="ci">📍</span><div><span class="contact-label">Address</span><br />Hyland 4412<br />800 W. Main Street<br />Whitewater, WI 53190</div></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule-section" />
+
+    <!-- ── RESEARCH ── -->
+    <section id="research">
+      <h2 class="section-title">Research</h2>
+
+      <p class="subsection-label">Working Papers</p>
+      <ul class="paper-list">
+        <li class="paper-item">
+          <p class="paper-title">"Rationality and Deterrence: Do Drug Offenders Respond to Incentives?"</p>
+          <p class="paper-meta">with Nicholas Lovett</p>
+          <a class="paper-link" href="https://drive.google.com/file/d/131huJCN9qpBZawHFRLp4oETmiNSo-T-P/view?usp=sharing" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Exposure to Human Capital and Intergenerational Persistence: Evidence from Compulsory Relocations"</p>
+          <p class="paper-meta">with Nicholas Lovett</p>
+          <a class="paper-link" href="https://drive.google.com/file/d/1nsSRTEovnIDzfTCwmJbyff44vUgmwxZ5/view?usp=sharing" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Revisiting the Crime-Unemployment Nexus"</p>
+          <p class="paper-meta">with David Welsch and Nicholas Lovett</p>
+        </li>
+      </ul>
+
+      <p class="subsection-label" style="margin-top:2.5rem;">Publications</p>
+      <ul class="paper-list">
+        <li class="paper-item">
+          <p class="paper-title">"Military Exposure and Crime in the Very Long Run: Evidence from the Vietnam Lotteries"</p>
+          <p class="paper-meta">with Nicholas Lovett · <em>Economic Inquiry</em>, forthcoming</p>
+          <a class="paper-link" href="https://ssrn.com/abstract=5034961" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Do Greater Sanctions Deter Youth Crime? Evidence from a Regression Discontinuity Design"</p>
+          <p class="paper-meta">with Nicholas Lovett · <em>Journal of Economic Behavior and Organization</em>, 2025</p>
+          <a class="paper-link" href="https://doi.org/10.1016/j.jebo.2025.107083" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Policing and Crime: Dynamic Panel Evidence from California"</p>
+          <p class="paper-meta">with Nicholas Lovett and David Welsch · <em>Oxford Economic Papers</em>, 2023</p>
+          <a class="paper-link" href="https://doi.org/10.1093/oep/gpac041" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Rare Homicides, Criminal Behavior, and the Returns to Police Labor"</p>
+          <p class="paper-meta">with Nicholas Lovett · <em>Journal of Economic Behavior and Organization</em>, 2022</p>
+          <a class="paper-link" href="https://doi.org/10.1016/j.jebo.2021.12.023" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"The Role of Specific Heritage Among Hispanic-Owned Banks in America"</p>
+          <p class="paper-meta">with Russ Kashian and Rashiqa Kamal · <em>Managerial Finance</em>, 2021</p>
+          <a class="paper-link" href="https://doi.org/10.1108/MF-09-2019-0442" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Family First or the Kindness of Strangers? Foster Care Placements and Adult Outcomes"</p>
+          <p class="paper-meta">with Nicholas Lovett · <em>Labour Economics</em>, 2020</p>
+          <a class="paper-link" href="https://doi.org/10.1016/j.labeco.2020.101840" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Has the Affordable Care Act Affected Health Care Efficiency?"</p>
+          <p class="paper-meta">with Russ Kashian and Nicholas Lovett · <em>Journal of Regulatory Economics</em>, 2020</p>
+          <a class="paper-link" href="https://doi.org/10.1007/s11149-020-09417-w" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Ownership Characteristics of Asian American Banks"</p>
+          <p class="paper-meta">with Russ Kashian and Rashiqa Kamal · <em>Journal of Economics and Finance</em>, 2019</p>
+          <a class="paper-link" href="https://rdcu.be/bcfXd" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"A Cost Efficiency Analysis of Local Commercial Banks in Taiwan"</p>
+          <p class="paper-meta">with Russ Kashian and Elaine Lin · <em>Asian Economic Journal</em>, 2019</p>
+          <a class="paper-link" href="https://onlinelibrary.wiley.com/doi/10.1111/asej.12170" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Income Uncertainty, Consumer Durables Investments and Home Production: Evidence from China"</p>
+          <p class="paper-meta">with Yabin Wang · <em>Contemporary Economic Policy</em>, 2019</p>
+          <a class="paper-link" href="http://onlinelibrary.wiley.com/doi/10.1111/coep.12261/full" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Have Electronic Benefits Cards Improved Food Access for Food Stamp Recipients?"</p>
+          <p class="paper-meta">with Nicholas Lovett · <em>Journal of Economic Studies</em>, 2017</p>
+          <a class="paper-link" href="http://www.emeraldinsight.com/doi/abs/10.1108/JES-10-2016-0193" target="_blank">View Paper →</a>
+        </li>
+        <li class="paper-item">
+          <p class="paper-title">"Health Returns to Modern Heating: Evidence From China"</p>
+          <p class="paper-meta"><em>Applied Economics</em>, 2017</p>
+          <a class="paper-link" href="http://www.tandfonline.com/doi/full/10.1080/00036846.2017.1349292" target="_blank">View Paper →</a>
+        </li>
+      </ul>
+    </section>
+
+    <hr class="rule-section" style="margin-top:3.5rem;" />
+
+    <!-- ── TEACHING ── -->
+    <section id="teaching">
+      <h2 class="section-title">Teaching</h2>
+
+      <div class="teaching-grid">
+        <div class="course-group">
+          <h3>BBA / BS Courses</h3>
+          <ul>
+            <li>ECON 201 <span>Principles of Microeconomics</span></li>
+            <li>ECON 245 <span>Business Statistics</span></li>
+            <li>ECON 345 <span>Econometrics</span></li>
+            <li>ECON 356 <span>Public Finance</span></li>
+            <li>ECON 445 <span>Health Economics</span></li>
+            <li>ECON 498 <span>Independent Study</span></li>
+          </ul>
+        </div>
+        <div class="course-group">
+          <h3>MS / MBA Courses</h3>
+          <ul>
+            <li>ECON 703 <span>Statistics Foundations</span></li>
+            <li>ECON 741 <span>Advanced Topics in Economics</span></li>
+            <li>ECON 745 <span>Health Economics</span></li>
+            <li>ECON 784 <span>Seminar Topics in Economics</span></li>
+            <li>ECON 798 <span>Independent Study</span></li>
+            <li>MKT 731 <span>Quantitative Methods for Business</span></li>
+          </ul>
+        </div>
+        <div class="course-group">
+          <h3>DBA Courses</h3>
+          <ul>
+            <li>DBA 820 <span>Applied Regression Analysis</span></li>
+            <li>DBA 830 <span>Advanced Applied Regression Analysis</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="teaching-award">
+        🏅 2018 UWW CoBE Leon P. Hermsen Outstanding Teaching Award
+      </div>
+
+      <div class="advising-block" style="margin-top:1.8rem;">
+        <p class="subsection-label">Student Research Advising</p>
+        <p><strong>Graduate Students:</strong> Luke Papak, Yebaihe Lu, Qingyu Liu, Anthony Galston, Katherine Galston, Elaine Lin, Thomas Haasl, Joseph Nowariak, Martin Reichhoff, Christian Eiler, Robert Wolny, Nicholas Walker, Justin Prentiss, Luke Francis.</p>
+        <p style="margin-top:.5rem;"><strong>Undergraduate Students:</strong> Brandon Rust, Haley Kraft, Nicole Carter, Emmett Storts, Nicole Lattin.</p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="site-wrap">
+    Yuhan (Cathy) Xue &nbsp;·&nbsp; Department of Economics, University of Wisconsin–Whitewater &nbsp;·&nbsp;
+    <a href="mailto:xuey@uww.edu" style="color:var(--accent);">xuey@uww.edu</a>
+  </div>
+</footer>
+
+</body>
+</html>

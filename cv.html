@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-P9NXCBJM');</script>
+  <!-- End Google Tag Manager -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <title>CV — Yuhan (Cathy) Xue</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #1a1a18;
+      --paper: #f5f2eb;
+      --cream: #ede8dc;
+      --accent: #7a4a2c;
+      --accent-light: #c4925a;
+      --muted: #6b6558;
+      --rule: #cfc9ba;
+      --serif: 'Playfair Display', Georgia, serif;
+      --body: 'Source Serif 4', Georgia, serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--body);
+      font-size: 17px;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: .018;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 200px;
+    }
+
+    .site-wrap { max-width: 840px; margin: 0 auto; padding: 0 2rem; }
+
+    /* ── Header / Nav ── */
+    header {
+      border-bottom: 1px solid var(--rule);
+      padding: 1.4rem 0;
+      position: sticky;
+      top: 0;
+      background: var(--paper);
+      z-index: 100;
+    }
+
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+
+    .nav-name {
+      font-family: var(--serif);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: .02em;
+      color: var(--accent);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+
+    .nav-links a {
+      font-family: var(--body);
+      font-size: .88rem;
+      font-weight: 300;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      position: relative;
+      transition: color .2s;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0; right: 0;
+      height: 1px;
+      background: var(--accent-light);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .25s ease;
+    }
+
+    .nav-links a:hover { color: var(--ink); }
+    .nav-links a:hover::after, .nav-links a.active::after { transform: scaleX(1); }
+    .nav-links a.active { color: var(--ink); }
+
+    /* ── Page header ── */
+    .page-header {
+      padding: 4rem 0 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      animation: fadeUp .6s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    .page-header h1 {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 700;
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      font-size: .82rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .6rem 1.2rem;
+      border-radius: 3px;
+      transition: background .2s, transform .15s;
+      font-family: var(--body);
+      font-weight: 300;
+      white-space: nowrap;
+    }
+
+    .download-btn:hover { background: #5f3820; transform: translateY(-1px); }
+
+    /* ── CV Sections ── */
+    .cv-body {
+      animation: fadeUp .6s .08s ease both;
+      padding-bottom: 5rem;
+    }
+
+    .cv-section {
+      margin-bottom: 2.8rem;
+    }
+
+    .cv-section-title {
+      font-size: .75rem;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-family: var(--body);
+      font-weight: 400;
+      padding-bottom: .5rem;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 1.2rem;
+    }
+
+    /* Contact block */
+    .cv-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .3rem 2rem;
+      font-size: .9rem;
+      color: var(--muted);
+    }
+    .cv-contact a { color: var(--accent); text-decoration: none; }
+    .cv-contact a:hover { text-decoration: underline; }
+
+    /* Entry rows */
+    .cv-entry {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: .1rem 1.5rem;
+      margin-bottom: 1rem;
+      align-items: start;
+    }
+
+    .cv-entry-title {
+      font-size: .97rem;
+      color: var(--ink);
+      line-height: 1.45;
+    }
+
+    .cv-entry-sub {
+      font-size: .87rem;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .cv-entry-year {
+      font-size: .84rem;
+      color: var(--muted);
+      white-space: nowrap;
+      text-align: right;
+      padding-top: .1rem;
+    }
+
+    /* Publication bullets */
+    .cv-pub-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .85rem;
+    }
+
+    .cv-pub-list li {
+      font-size: .93rem;
+      line-height: 1.6;
+      padding-left: 1.1em;
+      position: relative;
+      color: var(--ink);
+    }
+
+    .cv-pub-list li::before {
+      content: '·';
+      position: absolute;
+      left: 0;
+      color: var(--accent-light);
+    }
+
+    .cv-pub-list li a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: .78rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-left: .4em;
+    }
+
+    .cv-pub-list li a:hover { text-decoration: underline; }
+
+    /* Conferences */
+    .cv-conf-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .45rem;
+    }
+
+    .cv-conf-list li {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      font-size: .9rem;
+      color: var(--ink);
+    }
+
+    .cv-conf-list li span { color: var(--muted); font-size: .85rem; }
+
+    /* Teaching courses */
+    .cv-course-cols {
+      columns: 2;
+      column-gap: 2rem;
+    }
+
+    .cv-course-cols ul {
+      list-style: none;
+      break-inside: avoid;
+    }
+
+    .cv-course-cols li {
+      font-size: .9rem;
+      color: var(--ink);
+      padding: .2rem 0;
+      border-bottom: 1px dotted var(--rule);
+    }
+
+    /* Service list */
+    .cv-service-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .45rem;
+    }
+
+    .cv-service-list li {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      font-size: .9rem;
+      color: var(--ink);
+      gap: 1rem;
+    }
+
+    .cv-service-list li span { color: var(--muted); font-size: .84rem; white-space: nowrap; }
+
+    /* Inline list (refereeing, skills) */
+    .cv-inline { font-size: .92rem; color: var(--ink); line-height: 1.8; }
+
+    /* Subsection labels within sections */
+    .cv-subsection {
+      font-size: .78rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 1.4rem 0 .7rem;
+      font-family: var(--body);
+    }
+
+    /* Awards block */
+    .cv-award {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-size: .93rem;
+      padding: .45rem 0;
+      border-bottom: 1px dotted var(--rule);
+    }
+    .cv-award:last-child { border-bottom: none; }
+    .cv-award span { color: var(--muted); font-size: .84rem; }
+
+    /* Popular talks */
+    .cv-talk-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .5rem;
+    }
+    .cv-talk-list li { font-size: .9rem; color: var(--ink); padding-left: 1.1em; position: relative; }
+    .cv-talk-list li::before { content: '·'; position: absolute; left: 0; color: var(--accent-light); }
+    .cv-talk-list li span { color: var(--muted); font-size: .84rem; }
+
+    /* Footer */
+    footer {
+      margin-top: 5rem;
+      padding: 2rem 0;
+      border-top: 1px solid var(--rule);
+      font-size: .82rem;
+      color: var(--muted);
+      text-align: center;
+      letter-spacing: .04em;
+    }
+
+    @media (max-width: 600px) {
+      .page-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+      .cv-course-cols { columns: 1; }
+      .cv-entry { grid-template-columns: 1fr; }
+      .cv-entry-year { text-align: left; }
+      .cv-conf-list li, .cv-service-list li { grid-template-columns: 1fr; }
+      .nav-links { gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9NXCBJM"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header>
+  <div class="site-wrap">
+    <nav>
+      <a href="index.html" class="nav-name">Yuhan (Cathy) Xue</a>
+      <ul class="nav-links">
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#teaching">Teaching</a></li>
+        <li><a href="cv.html" class="active">CV</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="site-wrap">
+
+    <div class="page-header">
+      <h1>Curriculum Vitae</h1>
+      <a class="download-btn" href="cv_xue_may26.pdf" download>
+        ↓ Download PDF
+      </a>
+    </div>
+
+    <div class="cv-body">
+
+      <!-- Contact -->
+      <div class="cv-section">
+        <p class="cv-section-title">Contact</p>
+        <div class="cv-contact">
+          <div>Hyland 4412, 800 W. Main Street, Whitewater, WI 53190</div>
+          <div>(262) 472-1354</div>
+          <div><a href="mailto:xuey@uww.edu">xuey@uww.edu</a></div>
+        </div>
+      </div>
+
+      <!-- Appointments -->
+      <div class="cv-section">
+        <p class="cv-section-title">Appointments</p>
+        <div class="cv-entry">
+          <div>
+            <div class="cv-entry-title">Professor of Economics</div>
+            <div class="cv-entry-sub">University of Wisconsin–Whitewater</div>
+          </div>
+          <div class="cv-entry-year">2024–Present</div>
+        </div>
+        <div class="cv-entry">
+          <div>
+            <div class="cv-entry-title">Associate Professor of Economics</div>
+            <div class="cv-entry-sub">University of Wisconsin–Whitewater</div>
+          </div>
+          <div class="cv-entry-year">2019–2024</div>
+        </div>
+        <div class="cv-entry">
+          <div>
+            <div class="cv-entry-title">Assistant Professor of Economics</div>
+            <div class="cv-entry-sub">University of Wisconsin–Whitewater</div>
+          </div>
+          <div class="cv-entry-year">2014–2019</div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="cv-section">
+        <p class="cv-section-title">Education</p>
+        <div class="cv-entry">
+          <div>
+            <div class="cv-entry-title">Ph.D. in Economics</div>
+            <div class="cv-entry-sub">University of California, Santa Cruz</div>
+          </div>
+          <div class="cv-entry-year">2014</div>
+        </div>
+        <div class="cv-entry">
+          <div>
+            <div class="cv-entry-title">M.S. in Economics</div>
+            <div class="cv-entry-sub">Hong Kong University of Science and Technology</div>
+          </div>
+          <div class="cv-entry-year">2008</div>
+        </div>
+        <div class="cv-entry">
+          <div>
+            <div class="cv-entry-title">B.A. in Economics</div>
+            <div class="cv-entry-sub">Peking University</div>
+          </div>
+          <div class="cv-entry-year">2007</div>
+        </div>
+      </div>
+
+      <!-- Research -->
+      <div class="cv-section">
+        <p class="cv-section-title">Research</p>
+
+        <p class="cv-subsection">Publications</p>
+        <ul class="cv-pub-list">
+          <li>"Do Greater Sanctions Deter Youth Crime? Evidence from a Regression Discontinuity Design," with Nicholas Lovett. <em>Journal of Economic Behavior &amp; Organization</em>, 236, 107083, 2025. <a href="https://doi.org/10.1016/j.jebo.2025.107083" target="_blank">Link →</a></li>
+          <li>"Policing and Crime: Dynamic Panel Evidence from California," with Nicholas Lovett and David Welsch. <em>Oxford Economic Papers</em>, 75(3): 750–779, 2023. <a href="https://doi.org/10.1093/oep/gpac041" target="_blank">Link →</a></li>
+          <li>"Rare Homicides, Criminal Behavior, and the Returns to Police Labor," with Nicholas Lovett. <em>Journal of Economic Behavior &amp; Organization</em>, 194: 172–195, 2022. <a href="https://doi.org/10.1016/j.jebo.2021.12.023" target="_blank">Link →</a></li>
+          <li>"Family First or the Kindness of Strangers? Foster Care Placements and Adult Outcomes," with Nicholas Lovett. <em>Labour Economics</em>, 65: 101840, 2020. <a href="https://doi.org/10.1016/j.labeco.2020.101840" target="_blank">Link →</a></li>
+          <li>"Has the Affordable Care Act Affected Hospital Efficiency?" with Russ Kashian and Nicholas Lovett. <em>Journal of Regulatory Economics</em>, 58(2–3): 193–233, 2020. <a href="https://doi.org/10.1007/s11149-020-09417-w" target="_blank">Link →</a></li>
+          <li>"Ownership Characteristics of Hispanic-Owned Banks in America," with Russ Kashian and Rashiqa Kamal. <em>Managerial Finance</em>, 2020.</li>
+          <li>"Income Uncertainty, Consumer Durables Investments and Home Production: Evidence from China," with Yabin Wang. <em>Contemporary Economic Policy</em>, 37(2), 312–331, 2019. <a href="http://onlinelibrary.wiley.com/doi/10.1111/coep.12261/full" target="_blank">Link →</a></li>
+          <li>"Ownership Characteristics of Asian American Banks," with Russ Kashian and Rashiqa Kamal. <em>Journal of Economics and Finance</em>, 43(3), 528–551, 2019. <a href="https://rdcu.be/bcfXd" target="_blank">Link →</a></li>
+          <li>"A Cost Efficiency Analysis of Local Commercial Banks in Taiwan," with Russ Kashian and Elaine Lin. <em>Asian Economic Journal</em>, 33(1), 87–108, 2019. <a href="https://onlinelibrary.wiley.com/doi/10.1111/asej.12170" target="_blank">Link →</a></li>
+          <li>"Have Electronic Benefits Cards Improved Food Access for Food Stamp Recipients?" with Nicholas Lovett. <em>Journal of Economic Studies</em>, 44(6), 958–975, 2017. <a href="http://www.emeraldinsight.com/doi/abs/10.1108/JES-10-2016-0193" target="_blank">Link →</a></li>
+          <li>"Health Returns to Modern Heating: Evidence from China." <em>Applied Economics</em>, 50(10), 1059–1073, 2017. <a href="http://www.tandfonline.com/doi/full/10.1080/00036846.2017.1349292" target="_blank">Link →</a></li>
+        </ul>
+
+        <p class="cv-subsection">Working Papers</p>
+        <ul class="cv-pub-list">
+          <li>"Military Exposure and Crime in the Very Long Run: Evidence from the Vietnam Lotteries," with Nicholas Lovett. <a href="https://ssrn.com/abstract=5034961" target="_blank">Link →</a></li>
+          <li>"Rationality and Deterrence: Do Drug Offenders Respond to Incentives?," with Nicholas Lovett. <a href="https://drive.google.com/file/d/131huJCN9qpBZawHFRLp4oETmiNSo-T-P/view?usp=sharing" target="_blank">Link →</a></li>
+          <li>"Revisiting the Crime-Unemployment Nexus," with Nicholas Lovett and David Welsch.</li>
+          <li>"Exposure to Human Capital and Intergenerational Persistence: Evidence from Compulsory Relocations," with Nicholas Lovett. <a href="https://drive.google.com/file/d/1nsSRTEovnIDzfTCwmJbyff44vUgmwxZ5/view?usp=sharing" target="_blank">Link →</a></li>
+        </ul>
+      </div>
+
+      <!-- Conferences -->
+      <div class="cv-section">
+        <p class="cv-section-title">Conference Presentations</p>
+        <ul class="cv-conf-list">
+          <li>The 18th International Symposium on Human Capital and Labor Markets <span>Dec 2026</span></li>
+          <li>The 27th Colloquium on Personnel Economics (COPE) <span>May 2025</span></li>
+          <li>Eastern Economic Association (EEA) Annual Conference <span>Feb 2023</span></li>
+          <li>Missouri Valley Economic Association (MVEA) Annual Conference <span>Oct 2022</span></li>
+          <li>Western Economic Association (WEAI) Annual Conference <span>Jun 2022</span></li>
+          <li>Wisconsin Economic Association (WEA) Annual Conference <span>Nov 2021</span></li>
+          <li>Illinois Economic Association (IEA) Annual Conference <span>Oct 2021</span></li>
+          <li>Missouri Valley Economic Association (MVEA) Annual Conference <span>Oct 2021</span></li>
+          <li>Midwest Economic Research Group (MERG) Annual Meeting <span>Jul 2021</span></li>
+          <li>Society of Labor Economists (SOLE) Annual Conference <span>May 2019</span></li>
+          <li>Association for Public Policy Analysis and Management (APPAM) <span>Nov 2018</span></li>
+          <li>Royal Economic Society (RES) Annual Conference <span>Mar 2018</span></li>
+          <li>Missouri Valley Economic Association (MVEA) Conference <span>Oct 2017</span></li>
+          <li>Midwest Economic Research Group (MERG) Annual Meeting <span>Aug 2017</span></li>
+          <li>Missouri Valley Economic Association (MVEA) Conference <span>Oct 2016</span></li>
+          <li>Western Economic Association (WEAI) Annual Conference <span>Jun 2016</span></li>
+          <li>Western Economic Association (WEAI) Annual Conference <span>Jun 2015</span></li>
+          <li>Midwest Economic Association (MEA) Annual Conference <span>Apr 2015</span></li>
+        </ul>
+      </div>
+
+      <!-- Teaching -->
+      <div class="cv-section">
+        <p class="cv-section-title">Teaching</p>
+
+        <p class="cv-subsection">Courses Taught at UW–Whitewater</p>
+        <div class="cv-course-cols">
+          <ul>
+            <li>ECON 201 — Principles of Microeconomics</li>
+            <li>ECON 245 — Business Statistics</li>
+            <li>ECON 345 — Econometrics</li>
+            <li>ECON 356 — Public Finance</li>
+            <li>ECON 445 — Health Economics</li>
+            <li>ECON 498 — Independent Study</li>
+            <li>ECON 703 — Statistics Foundations</li>
+            <li>ECON 741 — Advanced Topics in Economics</li>
+            <li>ECON 745 — Health Economics</li>
+            <li>ECON 784 — Seminar Topics in Economics</li>
+            <li>ECON 798 — Independent Study</li>
+            <li>MKT 731 — Quantitative Analysis for Business</li>
+            <li>DBA 820 — Applied Regression Analysis</li>
+            <li>DBA 830 — Advanced Applied Regression Analysis</li>
+          </ul>
+        </div>
+
+        <p class="cv-subsection">Student Evaluations</p>
+        <p class="cv-inline">4.81–4.82 on a Likert scale of 5 &nbsp;(Fall 2018–Spring 2023)</p>
+
+        <p class="cv-subsection">Student Supervision</p>
+        <p class="cv-inline"><strong style="font-weight:400; color:var(--ink);">Graduate:</strong> Katie Beck, Thomas Haasl, Elaine Lin, Luke Papak, Anthony Galston, Martin Reichhoff, Joseph Nowariak, Christian Eiler, Robert Wolny, Justin Prentiss, Yebaihe Lu, Nicholas Walker, Qingyu Liu.</p>
+        <p class="cv-inline" style="margin-top:.4rem;"><strong style="font-weight:400; color:var(--ink);">Undergraduate:</strong> Nicole Lattin, Emmett Storts, Brandon Rust, Haley Kraft, Nicole Carter, Taylor Griffith, Ron Tittle.</p>
+      </div>
+
+      <!-- Service -->
+      <div class="cv-section">
+        <p class="cv-section-title">Professional &amp; University Activities</p>
+
+        <p class="cv-subsection">Refereeing</p>
+        <p class="cv-inline">Child and Youth Services Review · Review of Law and Economics · Frontiers in Public Health · Journal of Labor Research · International Review of Economics and Finance · Health and Technology · Applied Economics</p>
+
+        <p class="cv-subsection">Department Service (Selected)</p>
+        <ul class="cv-service-list">
+          <li>Tenure-track Search Committee, Chair <span>2023–Present</span></li>
+          <li>Scholarship and Awards Committee <span>2020–Present</span></li>
+          <li>Department Outreach Committee <span>2018–Present</span></li>
+          <li>Academic Staff Search Committee, Chair <span>2021–2022</span></li>
+          <li>245 Essential Learning Outcomes (ELO) Development Coordinator <span>2022–2023</span></li>
+        </ul>
+
+        <p class="cv-subsection">College Service (Selected)</p>
+        <ul class="cv-service-list">
+          <li>CoBE Constituency Standards Committee (CSC), Chair and Member <span>2021–Present</span></li>
+          <li>CoBE Online Program Excellence Committee (OPEC) <span>2022–Present</span></li>
+          <li>CoBE Research Committee <span>2020–2022</span></li>
+        </ul>
+
+        <p class="cv-subsection">University Service (Selected)</p>
+        <ul class="cv-service-list">
+          <li>Faculty Grievance Committee <span>2018–Present</span></li>
+          <li>Honors Council <span>2021–2022</span></li>
+          <li>Faculty Budget Committee <span>2018–2020</span></li>
+          <li>Academic Standards Committee <span>2018–2020</span></li>
+        </ul>
+
+        <p class="cv-subsection">Popular Talks &amp; Articles</p>
+        <ul class="cv-talk-list">
+          <li>WalletHub Expert Commentary "The Car Insurance Market" <span>· Jul 2023</span></li>
+          <li>Kromrey Foreign Language Club Lecture "Chinese Language, Culture, and Economy" <span>· Jan 2023</span></li>
+          <li>Janesville Library Lecture "China's Path: Economic Successes &amp; Challenges" <span>· Sep 2021</span></li>
+          <li>Monona Scholarly Scoop talk "Is the American Dream Dead?" <span>· Sep 2018</span></li>
+          <li>Popular Article at <em>The Crime Report</em> "How Far Should 'Raise-the-Age' Reforms Go?" <span>· Mar 2018</span></li>
+          <li>Whitewater Scholarly Scoop talk "The Economics of BMI" <span>· Oct 2017</span></li>
+          <li>Monona Radio Station talk "Health Benefits of Modern Heating" <span>· Sep 2017</span></li>
+        </ul>
+      </div>
+
+      <!-- Awards -->
+      <div class="cv-section">
+        <p class="cv-section-title">Awards</p>
+        <div class="cv-award">UW–Whitewater CoBE Outstanding Research Award <span>2022</span></div>
+        <div class="cv-award">UW–Whitewater CoBE Leon P. Hermsen Outstanding Teaching Award <span>2018</span></div>
+      </div>
+
+      <!-- Other -->
+      <div class="cv-section">
+        <p class="cv-section-title">Other</p>
+        <p class="cv-inline"><strong style="font-weight:400;">Programming:</strong> Stata, R, Python, LaTeX</p>
+        <p class="cv-inline" style="margin-top:.4rem;"><strong style="font-weight:400;">Languages:</strong> Chinese (Native), English (Fluent)</p>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="site-wrap">
+    Yuhan (Cathy) Xue &nbsp;·&nbsp; Department of Economics, University of Wisconsin–Whitewater &nbsp;·&nbsp;
+    <a href="mailto:xuey@uww.edu" style="color:var(--accent);">xuey@uww.edu</a>
+  </div>
+</footer>
+
+</body>
+</html>
